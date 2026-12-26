@@ -1,1 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Track, Lab Check & Wholesale | Kiva Honey</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div id="announce-bar" class="announce">Pure Raw Indian Honey</div>
+  <nav>
+    <a href="index.html" class="brand">KIVA HONEY</a>
+    <div class="links">
+      <a href="shop.html">Shop</a>
+      <a href="track.html">Track & Lab Check</a>
+      <a href="checkout.html" class="cart-badge">Cart (<span id="nav-cart-count">0</span>)</a>
+    </div>
+  </nav>
+
+  <main class="container grid-2">
+    <div class="card">
+      <h2>Track Your Order</h2>
+      <input type="text" id="track-order-id" placeholder="Order ID (e.g., KIVA-123456)" />
+      <button id="track-order-btn" class="btn">Check Status</button>
+      <div id="track-result" style="margin-top:1rem;"></div>
+    </div>
+
+    <div class="card">
+      <h2>Verify Batch Lab Report</h2>
+      <input type="text" id="batch-code-input" placeholder="Batch Code (e.g., KIVA-2026-B01)" />
+      <button id="batch-check-btn" class="btn">Verify Purity</button>
+      <div id="batch-result" style="margin-top:1rem;"></div>
+    </div>
+
+    <form id="b2b-form" class="card">
+      <h2>Bulk / Corporate / Wholesale Inquiry</h2>
+      <input type="text" id="b2b-name" placeholder="Your Name / Company Name" required />
+      <input type="tel" id="b2b-phone" placeholder="WhatsApp / Mobile Number" required />
+      <input type="text" id="b2b-qty" placeholder="Estimated Quantity (e.g., 50 Jars / 20 kg)" required />
+      <textarea id="b2b-msg" rows="2" placeholder="Requirement details (gifting, retail, white-label)..."></textarea>
+      <button type="submit" class="btn">Send Inquiry</button>
+      <p id="b2b-res" style="margin-top:0.6rem; color:green; font-size:0.9rem;"></p>
+    </form>
+
+    <form id="review-form" class="card">
+      <h2>Leave a Customer Review</h2>
+      <input type="text" id="rev-name" placeholder="Your Name" required />
+      <select id="rev-rating">
+        <option value="5">★★★★★ (5/5)</option>
+        <option value="4">★★★★☆ (4/5)</option>
+        <option value="3">★★★☆☆ (3/5)</option>
+      </select>
+      <textarea id="rev-text" rows="2" placeholder="Share your experience with Kiva Honey..." required></textarea>
+      <button type="submit" class="btn">Submit Review</button>
+      <p id="rev-res" style="margin-top:0.6rem; color:green; font-size:0.9rem;"></p>
+    </form>
+  </main>
+
+  <script type="module" src="js/store.js"></script>
+</body>
+</html>
 
