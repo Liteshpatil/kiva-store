@@ -1,1 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shop | Kiva Honey</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div id="announce-bar" class="announce">Pure Raw Indian Honey</div>
+  <nav>
+    <a href="index.html" class="brand">KIVA HONEY</a>
+    <div class="links">
+      <a href="shop.html">Shop</a>
+      <a href="track.html">Track & Lab Check</a>
+      <a href="checkout.html" class="cart-badge">Cart (<span id="nav-cart-count">0</span>)</a>
+    </div>
+  </nav>
+
+  <main class="container">
+    <h1 style="margin-bottom:1rem;">Shop Pure Honey</h1>
+    <div class="filter-bar">
+      <input type="text" id="search-input" placeholder="Search honey (e.g., Forest, Mustard)..." />
+      <select id="category-filter">
+        <option value="all">All Categories</option>
+        <option value="Monofloral">Monofloral</option>
+        <option value="Multifloral">Multifloral</option>
+        <option value="Infused">Infused / Gift Box</option>
+      </select>
+      <select id="sort-filter">
+        <option value="default">Sort: Featured</option>
+        <option value="low">Price: Low to High</option>
+        <option value="high">Price: High to Low</option>
+      </select>
+    </div>
+    <div id="shop-grid" class="grid">Loading catalog...</div>
+  </main>
+
+  <a id="wa-float-link" href="#" target="_blank" class="wa-float">WhatsApp Us</a>
+  <footer>© 2026 Kiva Honey • <span id="footer-fssai">FSSAI Certified</span></footer>
+  <script type="module" src="js/store.js"></script>
+</body>
+</html>
 
