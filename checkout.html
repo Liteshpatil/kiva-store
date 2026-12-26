@@ -1,1 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Checkout | Kiva Honey</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+</head>
+<body>
+  <div id="announce-bar" class="announce">Pure Raw Indian Honey</div>
+  <nav>
+    <a href="index.html" class="brand">KIVA HONEY</a>
+    <div class="links">
+      <a href="shop.html">Shop</a>
+      <a href="track.html">Track & Lab Check</a>
+      <a href="checkout.html" class="cart-badge">Cart (<span id="nav-cart-count">0</span>)</a>
+    </div>
+  </nav>
+
+  <main class="container">
+    <h1 style="margin-bottom:1.3rem;">Cart & Checkout</h1>
+    <div class="grid-2">
+      <div class="card">
+        <div>
+          <h3>Order Summary</h3>
+          <div id="cart-items" style="margin:1rem 0;"></div>
+          <div style="display:flex; gap:0.5rem;">
+            <input type="text" id="coupon-code" placeholder="Coupon Code" style="margin:0;" />
+            <button id="apply-coupon-btn" class="btn">Apply</button>
+          </div>
+          <p id="coupon-msg" style="font-size:0.85rem; margin:0.5rem 0;"></p>
+        </div>
+        <div>
+          <hr style="margin:1rem 0; border:0; border-top:1px solid var(--border);" />
+          <div class="row"><span>Subtotal</span><strong id="sub-total">₹0</strong></div>
+          <div class="row"><span>Discount</span><strong id="discount-val">-₹0</strong></div>
+          <div class="row"><span id="ship-label">Shipping</span><strong id="shipping-val">₹0</strong></div>
+          <div class="row" style="font-size:1.2rem; margin-top:0.6rem;"><span>Total Payable</span><strong id="grand-total">₹0</strong></div>
+        </div>
+      </div>
+
+      <form id="checkout-form" class="card">
+        <h3>Delivery Details</h3>
+        <input type="text" id="cust-name" placeholder="Full Name" required />
+        <input type="tel" id="cust-phone" placeholder="10-Digit Mobile / WhatsApp" required />
+        <input type="email" id="cust-email" placeholder="Email (optional)" />
+        <textarea id="cust-address" rows="3" placeholder="Full Address (House, Area, City, State)" required></textarea>
+        <input type="text" id="cust-pincode" placeholder="6-Digit PIN Code" maxlength="6" required />
+        <select id="pay-method">
+          <option value="COD">Cash on Delivery (COD)</option>
+          <option value="RAZORPAY">Online Payment (UPI / Cards / NetBanking)</option>
+          <option value="UPI_WA">Manual UPI (Confirm on WhatsApp)</option>
+        </select>
+        <button type="submit" id="place-order-btn" class="btn" style="width:100%;">Place Order</button>
+        <div id="order-result" style="margin-top:1rem;"></div>
+      </form>
+    </div>
+  </main>
+
+  <script type="module" src="js/store.js"></script>
+</body>
+</html>
 
