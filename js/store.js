@@ -1,4 +1,4 @@
-const API_URL = "https://kiva-admin.web--dev.workers.dev"; // Replace with your Worker URL
+const API_URL = "https://kiva-api.web--dev.workers.dev"; // Replace with your Worker URL
 
 import { getCart, addToCart, changeQty, clearCart, updateNavCount } from "./cart.js";
 
